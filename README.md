@@ -1,6 +1,6 @@
 # ChaseFold
 
-[简体中文](#简体中文)
+[Open ChaseFold](https://loaff123.github.io/chasefold/) · [简体中文](#简体中文)
 
 At 132 chasing 167, a club side has 19 balls left. Finishing on exactly 167 cannot lift it above its opponent on net run rate. Finishing on 171 or 172 can. ChaseFold shows the last ball for each score, counts the shot sequences that work and lets you play them forward.
 
