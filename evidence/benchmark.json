@@ -1,0 +1,582 @@
+{
+  "seed": 1397247828,
+  "design": "Synthetic xorshift32. 120 per group, alternating playing and fixed rivals. 30 warmups. One JS thread, no timeout. Each of 120 orders once per group. Times exclude the separate exact bitset checks. Only full returns counts, certificates, minimum sixes and next shots.",
+  "measures": "Latest successful absolute ball or null. False yes and false no refer to feasibility. Early and late compare deadlines only when both say yes. Rounded uses nearest thousandth, ties away from zero, per rate. Designed near-ties and prefix gaps are stress tests, not observed frequencies.",
+  "all": {
+    "cases": 720,
+    "reachable": 435,
+    "targetRate": {
+      "falseYes": 74,
+      "falseNo": 97,
+      "tooEarly": 75,
+      "tooLate": 0,
+      "agree": 474
+    },
+    "targetCap": {
+      "falseYes": 0,
+      "falseNo": 157,
+      "tooEarly": 15,
+      "tooLate": 0,
+      "agree": 548
+    },
+    "sixCaps": {
+      "falseYes": 120,
+      "falseNo": 0,
+      "tooEarly": 0,
+      "tooLate": 0,
+      "agree": 600
+    },
+    "rounded": {
+      "falseYes": 0,
+      "falseNo": 68,
+      "tooEarly": 1,
+      "tooLate": 0,
+      "agree": 651
+    }
+  },
+  "byGroup": {
+    "comfortable": {
+      "cases": 120,
+      "reachable": 119,
+      "targetRate": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      },
+      "targetCap": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      },
+      "sixCaps": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      },
+      "rounded": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      }
+    },
+    "mixed": {
+      "cases": 120,
+      "reachable": 83,
+      "targetRate": {
+        "falseYes": 2,
+        "falseNo": 0,
+        "tooEarly": 17,
+        "tooLate": 0,
+        "agree": 101
+      },
+      "targetCap": {
+        "falseYes": 0,
+        "falseNo": 3,
+        "tooEarly": 14,
+        "tooLate": 0,
+        "agree": 103
+      },
+      "sixCaps": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      },
+      "rounded": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 1,
+        "tooLate": 0,
+        "agree": 119
+      }
+    },
+    "lastOver": {
+      "cases": 120,
+      "reachable": 35,
+      "targetRate": {
+        "falseYes": 33,
+        "falseNo": 1,
+        "tooEarly": 5,
+        "tooLate": 0,
+        "agree": 81
+      },
+      "targetCap": {
+        "falseYes": 0,
+        "falseNo": 5,
+        "tooEarly": 1,
+        "tooLate": 0,
+        "agree": 114
+      },
+      "sixCaps": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      },
+      "rounded": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      }
+    },
+    "burst": {
+      "cases": 120,
+      "reachable": 78,
+      "targetRate": {
+        "falseYes": 39,
+        "falseNo": 4,
+        "tooEarly": 53,
+        "tooLate": 0,
+        "agree": 24
+      },
+      "targetCap": {
+        "falseYes": 0,
+        "falseNo": 57,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 63
+      },
+      "sixCaps": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      },
+      "rounded": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      }
+    },
+    "prefixGap": {
+      "cases": 120,
+      "reachable": 0,
+      "targetRate": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      },
+      "targetCap": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      },
+      "sixCaps": {
+        "falseYes": 120,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 0
+      },
+      "rounded": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      }
+    },
+    "nearTie": {
+      "cases": 120,
+      "reachable": 120,
+      "targetRate": {
+        "falseYes": 0,
+        "falseNo": 92,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 28
+      },
+      "targetCap": {
+        "falseYes": 0,
+        "falseNo": 92,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 28
+      },
+      "sixCaps": {
+        "falseYes": 0,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 120
+      },
+      "rounded": {
+        "falseYes": 0,
+        "falseNo": 68,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 52
+      }
+    }
+  },
+  "byRival": {
+    "playing": {
+      "cases": 360,
+      "reachable": 221,
+      "targetRate": {
+        "falseYes": 37,
+        "falseNo": 46,
+        "tooEarly": 43,
+        "tooLate": 0,
+        "agree": 234
+      },
+      "targetCap": {
+        "falseYes": 0,
+        "falseNo": 79,
+        "tooEarly": 10,
+        "tooLate": 0,
+        "agree": 271
+      },
+      "sixCaps": {
+        "falseYes": 60,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 300
+      },
+      "rounded": {
+        "falseYes": 0,
+        "falseNo": 35,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 325
+      }
+    },
+    "fixed": {
+      "cases": 360,
+      "reachable": 214,
+      "targetRate": {
+        "falseYes": 37,
+        "falseNo": 51,
+        "tooEarly": 32,
+        "tooLate": 0,
+        "agree": 240
+      },
+      "targetCap": {
+        "falseYes": 0,
+        "falseNo": 78,
+        "tooEarly": 5,
+        "tooLate": 0,
+        "agree": 277
+      },
+      "sixCaps": {
+        "falseYes": 60,
+        "falseNo": 0,
+        "tooEarly": 0,
+        "tooLate": 0,
+        "agree": 300
+      },
+      "rounded": {
+        "falseYes": 0,
+        "falseNo": 33,
+        "tooEarly": 1,
+        "tooLate": 0,
+        "agree": 326
+      }
+    }
+  },
+  "examples": {
+    "comfortable": {
+      "group": "comfortable",
+      "job": {
+        "us": [
+          984,
+          744,
+          732,
+          660
+        ],
+        "rival": [
+          503,
+          494,
+          616,
+          376
+        ],
+        "playing": true,
+        "quota": 120,
+        "first": 129,
+        "balls": 93,
+        "runs": 104
+      },
+      "lastBall": {
+        "targetRate": 120,
+        "targetCap": 120,
+        "sixCaps": 120,
+        "rounded": 120,
+        "full": 120
+      },
+      "ways": "804614994614121",
+      "witness": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "rateOnly": {
+      "group": "lastOver",
+      "job": {
+        "us": [
+          1025,
+          992,
+          846,
+          759
+        ],
+        "rival": [
+          897,
+          859,
+          839,
+          737
+        ],
+        "playing": true,
+        "quota": 120,
+        "first": 149,
+        "balls": 117,
+        "runs": 115
+      },
+      "lastBall": {
+        "targetRate": 120,
+        "targetCap": null,
+        "rounded": null,
+        "sixCaps": null,
+        "full": null
+      },
+      "ways": "0",
+      "witness": null
+    },
+    "overshoot": {
+      "group": "burst",
+      "job": {
+        "us": [
+          997,
+          963,
+          433,
+          430
+        ],
+        "rival": [
+          3133,
+          2784,
+          3000,
+          2721
+        ],
+        "playing": false,
+        "quota": 120,
+        "first": 125,
+        "balls": 105,
+        "runs": 40
+      },
+      "lastBall": {
+        "targetRate": 119,
+        "targetCap": null,
+        "sixCaps": 120,
+        "full": 120,
+        "rounded": 120
+      },
+      "ways": "30",
+      "witness": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        3,
+        6
+      ]
+    },
+    "missingPrefix": {
+      "group": "prefixGap",
+      "job": {
+        "us": [
+          473,
+          464,
+          1122,
+          1003
+        ],
+        "rival": [
+          3134,
+          2944,
+          3167,
+          2882
+        ],
+        "playing": true,
+        "quota": 120,
+        "first": 176,
+        "balls": 118,
+        "runs": 171
+      },
+      "lastBall": {
+        "targetRate": null,
+        "targetCap": null,
+        "sixCaps": 120,
+        "rounded": null,
+        "full": null
+      },
+      "ways": "0",
+      "witness": null
+    },
+    "roundedTie": {
+      "group": "nearTie",
+      "job": {
+        "us": [
+          962,
+          909,
+          380,
+          360
+        ],
+        "rival": [
+          8607,
+          9116,
+          9101,
+          9065
+        ],
+        "playing": false,
+        "quota": 120,
+        "first": 187,
+        "balls": 119,
+        "runs": 186
+      },
+      "lastBall": {
+        "targetRate": null,
+        "targetCap": null,
+        "rounded": null,
+        "full": 120,
+        "sixCaps": 120
+      },
+      "ways": "1",
+      "witness": [
+        6
+      ]
+    }
+  },
+  "stress": [
+    {
+      "job": {
+        "us": [
+          600,
+          600,
+          600,
+          600
+        ],
+        "rival": [
+          300,
+          600,
+          1500,
+          600
+        ],
+        "playing": false,
+        "quota": 300,
+        "first": 1799,
+        "balls": 0,
+        "runs": 0
+      },
+      "ways": "1",
+      "digits": 1,
+      "minSix": 300,
+      "latest": 300
+    },
+    {
+      "job": {
+        "us": [
+          600,
+          600,
+          600,
+          600
+        ],
+        "rival": [
+          300,
+          600,
+          1500,
+          600
+        ],
+        "playing": false,
+        "quota": 300,
+        "first": 719,
+        "balls": 0,
+        "runs": 0
+      },
+      "ways": "547340586745810724853944181002539292970917403774324410389680312810220310714201512748745113332120874382303800942157834298048522237792775733022264228794363554404904692990312925086027708779401075714328898002049944806725982739419695973",
+      "digits": 231,
+      "minSix": 0,
+      "latest": 300
+    }
+  ],
+  "ms": {
+    "targetRate": {
+      "p50": 0.001051,
+      "p95": 0.002894,
+      "max": 0.049815
+    },
+    "targetCap": {
+      "p50": 0.001072,
+      "p95": 0.003545,
+      "max": 0.298469
+    },
+    "sixCaps": {
+      "p50": 0.004327,
+      "p95": 0.01352,
+      "max": 0.250476
+    },
+    "rounded": {
+      "p50": 0.004867,
+      "p95": 0.097466,
+      "max": 0.328464
+    },
+    "full": {
+      "p50": 0.053701,
+      "p95": 0.447402,
+      "max": 1.811622
+    },
+    "target1800": 71.018997,
+    "target720": 31.450281
+  },
+  "rssKiB": 56116
+}

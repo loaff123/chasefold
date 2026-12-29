@@ -1,0 +1,2 @@
+PASS seed 481923, 608 reverse DP checks, 386 also exhaustive
+208 infeasible, 20 require overshoot, 1 with a tied rate after a cutoff, 18 corruptions caught
